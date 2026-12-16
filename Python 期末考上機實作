@@ -1,0 +1,38 @@
+# Python 期末考上機實作
+
+- 班級：行銷系二年級
+- 姓名：曾苡瑄
+- 學號：D1446260
+
+## 檔案內容
+- `D1446260_final.py`：完整 Python 程式，包含題目指定的兩個函式及四組測試。
+- `執行結果.txt`：四組測試的實際執行輸出與短說明。
+
+## 執行方式
+使用 Python 3，在終端機切換到檔案所在資料夾後執行：
+
+```bash
+python D1446260_final.py
+```
+
+也可以將 `.py` 檔上傳至 Google Colab 後執行。
+
+## GitHub 上傳方式
+1. 登入 https://github.com/。
+2. 點右上角 `+`，選擇 `New repository`。
+3. Repository name 可填 `D1446260-python-final`。
+4. Visibility 依老師要求選擇；若需公開繳交，選 `Public`。
+5. 建立 Repository 後，點 `Add file` → `Upload files`。
+6. 上傳 `D1446260_final.py`、`執行結果.txt` 與 `README.md`。
+7. 按 `Commit changes` 完成上傳。
+8. 複製 Repository 首頁網址作為專案連結。
+9. 若老師要求程式連結，請點進 `D1446260_final.py`，複製該檔案頁面的網址。
+
+## 實作重點
+- CTR = clicks / impressions；曝光為 0 時回傳 `None`。
+- CPA = cost / orders；訂單為 0 時回傳 `None`。
+- 依題目指定順序判斷四種投放建議。
+- 清理名稱時不修改原始 `ads` 資料。
+- 整體 CTR、CPA 以總數計算，不平均個別廣告指標。
+- 四組測試各自重新初始化名單、分類計數與加總變數。
+- 不使用 CSV、JSON、讀檔、寫檔或額外套件。
